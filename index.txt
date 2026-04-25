@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[5494,["874","static/chunks/874-194f0bf852cee58d.js","177","static/chunks/app/layout-13d3ec064cc961e8.js"],"default"]
+3:I[7555,[],""]
+4:I[1295,[],""]
+5:I[6874,["874","static/chunks/874-194f0bf852cee58d.js","345","static/chunks/app/not-found-52222ef718bdb8a2.js"],""]
+6:I[894,[],"ClientPageRoot"]
+7:I[6835,["874","static/chunks/874-194f0bf852cee58d.js","974","static/chunks/app/page-8cd692ad049c6f7d.js"],"default"]
+a:I[9665,[],"MetadataBoundary"]
+c:I[9665,[],"OutletBoundary"]
+f:I[4911,[],"AsyncMetadataOutlet"]
+11:I[9665,[],"ViewportBoundary"]
+13:I[6614,[],""]
+:HL["/healtmonitoring/_next/static/css/4d64d086b80f05cb.css","style"]
+0:{"P":null,"b":"fKv0LAVrmNFbk-pr2k_yP","p":"/healtmonitoring","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/healtmonitoring/_next/static/css/4d64d086b80f05cb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"h-full","children":["$","body",null,{"className":"min-h-full bg-gray-50 text-gray-900 font-sans antialiased","children":[["$","$L2",null,{}],["$","main",null,{"className":"max-w-6xl mx-auto px-4 py-8","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"flex flex-col items-center justify-center min-h-[60vh] gap-6 text-center","children":[["$","span",null,{"className":"text-7xl","children":"🔍"}],["$","h1",null,{"className":"text-4xl font-bold text-gray-900","children":"404"}],["$","p",null,{"className":"text-gray-500","children":"This page could not be found."}],["$","$L5",null,{"href":"/","className":"px-5 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white rounded-xl font-semibold transition-colors","children":"Go to Dashboard"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"Component":"$7","searchParams":{},"params":{},"promises":["$@8","$@9"]}],["$","$La",null,{"children":"$Lb"}],null,["$","$Lc",null,{"children":["$Ld","$Le",["$","$Lf",null,{"promise":"$@10"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","LStoYOyPv3fLBdSZvMxr1",{"children":[["$","$L11",null,{"children":"$L12"}],null]}],null]}],false]],"m":"$undefined","G":["$13","$undefined"],"s":false,"S":true}
+14:"$Sreact.suspense"
+15:I[4911,[],"AsyncMetadata"]
+8:{}
+9:{}
+b:["$","$14",null,{"fallback":null,"children":["$","$L15",null,{"promise":"$@16"}]}]
+e:null
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+16:{"metadata":[["$","title","0",{"children":"HealthMonitor — Daily Wellness Tracker"}],["$","meta","1",{"name":"description","content":"Track your daily health metrics: sleep, stress, energy, mood, hydration and more."}]],"error":null,"digest":"$undefined"}
+10:{"metadata":"$16:metadata","error":null,"digest":"$undefined"}
